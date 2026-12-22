@@ -1,0 +1,7 @@
+# Hasil build NetBeans (dibuat ulang lewat Clean and Build)
+/build/
+/dist/
+# Setelan lokal NetBeans per komputer
+/nbproject/private/
+.DS_Store
+__MACOSX/
